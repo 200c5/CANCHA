@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body { font-family: 'DM Sans', sans-serif; overflow-x: hidden; }
+
+.app { min-height: 100vh; }
+
+.modo-oscuro {
+  --bg: #0D0D0D;
+  --bg-secundario: #1A1A1A;
+  --bg-terciario: #242424;
+  --texto-primario: #F5F4F0;
+  --texto-secundario: #888;
+  --borde: #222;
+}
+
+.modo-claro {
+  --bg: #F5F4F0;
+  --bg-secundario: #EBEBEB;
+  --bg-terciario: #E0E0E0;
+  --texto-primario: #0D0D0D;
+  --texto-secundario: #555;
+  --borde: #DDD;
+}
+
+.app {
+  background: var(--bg);
+  color: var(--texto-primario);
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.feed-col { border-right: 1px solid var(--borde); }
+
+@media (max-width: 900px) {
+  .main-layout { grid-template-columns: 1fr; }
+}
